@@ -17,7 +17,7 @@ def supported_geant4_versions():
 
 
 def modules_path_base_dir():
-	return '/cvmfs/oasis.opensciencegrid.org/jlab'
+	return '/cvmfs/jlab.opensciencegrid.org'
 
 
 def modules_path():
