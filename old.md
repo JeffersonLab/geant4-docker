@@ -16,7 +16,7 @@
 
 **jeffersonlab/base:**[cvmfs-]-**'ostype'**
 
-All base containers have the install directory `/cvmfs/oasis.opensciencegrid.org/jlab/geant4/`.
+All base containers have the install directory `/cvmfs/jlab.opensciencegrid.org/geant4/`.
 The 'cvmfs' based container do not have root or other packages needed to compile software 
 in order to make them leaner.
 
@@ -168,8 +168,8 @@ set cvmfsPath = /cvmfs/oasis.opensciencegrid.org/jlab/hallb/clas12/sw/
 set cvmfsSetupFile = $cvmfsPath/setup.csh
 source $cvmfsSetupFile $cvmfsPath
 module load sqlite/5.7
-setenv SIM_HOME /cvmfs/oasis.opensciencegrid.org/jlab/geant4
-source /cvmfs/oasis.opensciencegrid.org/jlab/geant4/ceInstall/setup.csh
+setenv SIM_HOME /cvmfs/jlab.opensciencegrid.org/geant4
+source /cvmfs/jlab.opensciencegrid.org/geant4/ceInstall/setup.csh
 module load gemc/5.9
 setenv RCDB_CONNECTION mysql://null
 

@@ -6,7 +6,7 @@ SHELL ["/bin/bash", "-c"]
 ENV AUTOBUILD=1
 
 # ceInstall update
-RUN cd /cvmfs/oasis.opensciencegrid.org/jlab/geant4/modules \
+RUN cd /cvmfs/jlab.opensciencegrid.org/geant4/modules \
     &&  git pull  
 
 # coatjava dependencies installation using tarball
@@ -18,7 +18,7 @@ RUN dnf install -y --allowerasing maven jq perl-DBI perl-DBD-SQLite perl-XML-Lib
     && ln -s /usr/local/groovy/bin/groovy /usr/bin/groovy 
 
 RUN source /etc/profile.d/localSetup.sh \
-    && module use /cvmfs/oasis.opensciencegrid.org/jlab/geant4/modules \
+    && module use /cvmfs/jlab.opensciencegrid.org/geant4/modules \
     && install_gemc 6.2 \
     && install_gemc dev
 

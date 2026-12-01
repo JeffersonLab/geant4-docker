@@ -15,13 +15,13 @@ RUN dnf install -y pelican pelican-osdf-compat pelican-server htgettoken \
  && rm -rf /var/cache/dnf
 
 # ceInstall checkout 05bd952 that was working with 2.12
-RUN cd /cvmfs/oasis.opensciencegrid.org/jlab/geant4/modules \
+RUN cd /cvmfs/jlab.opensciencegrid.org/geant4/modules \
     &&  git checkout 05bd952
 
 RUN echo "module load gemc/2.12" >> /etc/profile.d/localSetup.sh
 
 RUN source /etc/profile.d/localSetup.sh \
-    && module use /cvmfs/oasis.opensciencegrid.org/jlab/geant4/modules \
+    && module use /cvmfs/jlab.opensciencegrid.org/geant4/modules \
     && module load sim_system \
     && install_gemc 2.12
 
